@@ -1,0 +1,8 @@
+node_modules
+dist
+.venv
+*.batch.json
+art/test
+tools/*.log
+old_game
+.claude
