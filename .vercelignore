@@ -1,0 +1,6 @@
+art
+legacy
+old_game
+dist
+.venv
+tools/*.log

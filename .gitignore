@@ -6,3 +6,4 @@ art/test
 tools/*.log
 old_game
 .claude
+.vercel
